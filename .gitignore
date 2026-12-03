@@ -1,0 +1,17 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Log dan file sementara
+*.log
+*.tmp
+
+# Cadangan JSON hasil ekspor uji coba (jika tersimpan di dalam folder proyek)
+pelacak-keuangan-*.json
