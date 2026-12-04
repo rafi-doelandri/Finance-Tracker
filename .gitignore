@@ -15,3 +15,5 @@ desktop.ini
 
 # Cadangan JSON hasil ekspor uji coba (jika tersimpan di dalam folder proyek)
 pelacak-keuangan-*.json
+
+graphify-out/
